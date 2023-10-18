@@ -22,7 +22,7 @@ release is.
 
 ### Will Turpentine work with extension XYZ?
 
-It depends, see the [compatibility list](https://github.com/nexcess/magento-turpentine/wiki/Compatibility),
+It depends, see the [compatibility list](https://github.com/milansimek/magento-turpentine/wiki/Compatibility),
 or open a ticket if you can't find it there.
 
 ### Will Turpentine work in a shared hosting environment?

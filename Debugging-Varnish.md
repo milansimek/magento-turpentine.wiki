@@ -9,7 +9,7 @@ If you're just getting started with Turpentine, odds are you're going to be sett
 
 1. Install and configure your Magento site. Make sure everything is working correctly before proceeding!
 2. Install and configure Varnish. Set it up with a default VCL such that it will pass all requests through directly to Magento. Of course, there's no performance advantage to be had (yet) - the idea is that you can seamlessly access your Magento site via the Varnish port.
-3. Install and configure Turpentine - see [installation](https://github.com/nexcess/magento-turpentine/wiki/Installation).
+3. Install and configure Turpentine - see [installation](https://github.com/milansimek/magento-turpentine/wiki/Installation).
 4. Test!
 
 
@@ -23,7 +23,7 @@ After installing, testing is critical. Look especially closely at any blocks tha
 ## How do I know if Varnish is working?
 
 ### Debugging
-Turn on [debugging](https://github.com/nexcess/magento-turpentine/wiki/Configuration#general-options) in Turpentine and refresh the caches. You should now see varnish related headers on each request. You should also see messages in the log. Remember that by default, a user's first cache is passed through to Magento, in order to receive a valid session cookie - as a result, the first time you request a page, you will *not* see Turpentine related messages in the source code or logs.
+Turn on [debugging](https://github.com/milansimek/magento-turpentine/wiki/Configuration#general-options) in Turpentine and refresh the caches. You should now see varnish related headers on each request. You should also see messages in the log. Remember that by default, a user's first cache is passed through to Magento, in order to receive a valid session cookie - as a result, the first time you request a page, you will *not* see Turpentine related messages in the source code or logs.
 
 ### Page source changes
 Go to a page. If it's not the very first request to the site, you should be able to see places where ESI includes are being used (assuming you're using ESI includes), shown by comments like this in the page source (if debugging is not turned on):
