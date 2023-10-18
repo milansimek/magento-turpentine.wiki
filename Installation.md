@@ -52,4 +52,4 @@ Configuration > Developer > Template Settings > Allow Symlinks` to "Yes".
 
     **Note** Many other caching extensions are incompatible with Turpentine, so it you should also disable any other caching extensions (in addition to EE's full page cache) to avoid issues. 
 
-1. Installation done! Head over to the [Configuration](/nexcess/magento-turpentine/wiki/Configuration) page.
+1. Installation done! Head over to the [Configuration](/milansimek/magento-turpentine/wiki/Configuration) page.

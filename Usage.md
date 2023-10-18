@@ -26,7 +26,7 @@ otherwise break the site (as ESI processing will be disabled in Varnish).
 The *Activate Varnish Bypass* button will set a cookie in the browser that will bypass Varnish. This can be helpful when debugging ESI policies. *Flush Matching Urls* allows the flushing of the Varnish cache for all URLs that match the regular expression pattern entered. For best results, only enter a portion of the URL - *without* the leading slash.
 
 Blocks can be specified to be ESI included using an
-[ESI cache policy](/nexcess/magento-turpentine/wiki/ESI_Cache_Policy). Turpentine
+[ESI cache policy](/milansimek/magento-turpentine/wiki/ESI_Cache_Policy). Turpentine
 comes with ESI cache policies that should cover a basic Magento install. Please
 see the ESI cache policy wiki page (linked above) to define additional blocks to
 ESI include.

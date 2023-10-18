@@ -9,7 +9,7 @@ changes to the running Varnish config and save the VCL so manually hitting the
 longer be necessary.
 
 Once you're done configuring, head over to the
-[Usage](/nexcess/magento-turpentine/wiki/Usage) page.
+[Usage](/milansimek/magento-turpentine/wiki/Usage) page.
 
 ## Varnish Options
 
